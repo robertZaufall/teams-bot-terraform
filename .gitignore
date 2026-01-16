@@ -1,0 +1,11 @@
+gcp_credentials.json
+.terraform/
+.terraform.*
+terraform.tfstate*
+.env
+cred_notused.txt
+terraform.tfvars
+teams-app/
+credentials.txt
+azure_credentials.json
+config.azurerm.tfbackend
